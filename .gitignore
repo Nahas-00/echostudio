@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+venv/
+.venv_*/
+env/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+
+# Editor / IDE settings
+.vscode/
+.idea/
+.agents/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, backups, and temporary files
+*.log
+*.bak
+*.tmp
+
+# Local audio recordings & downloaded Whisper weights
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.pt
